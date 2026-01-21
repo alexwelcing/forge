@@ -1,0 +1,8 @@
+{
+  "name": "Forgery",
+  "description": "See that thing? Make it.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
